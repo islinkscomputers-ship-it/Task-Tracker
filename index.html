@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Tracker</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Splash Screen -->
+<div id="splash">
+  <img src="splash.png" alt="App Logo">
+</div>
+
+<header>
+  <h1>Task Tracker</h1>
+  <button id="themeToggle">🌙</button>
+</header>
+
+<!-- PIN Setup -->
+<div id="pinSetup" class="pin-setup hidden">
+  <input type="password" id="pinInput" placeholder="Set 4-digit PIN" maxlength="4">
+  <button id="savePin">Save PIN</button>
+</div>
+
+<!-- Progress -->
+<div class="progress-box">
+  <p id="progressText">Progress: 0%</p>
+  <div class="progress-bar">
+    <div id="progressFill"></div>
+  </div>
+</div>
+
+<!-- Add Task -->
+<div class="add-task">
+  <textarea id="taskTitle" placeholder="Write your task or note here..."></textarea>
+  <input type="datetime-local" id="reminderTime">
+  <button id="addTaskBtn">Add Task</button>
+</div>
+
+<!-- Task List -->
+<div id="taskList"></div>
+
+<!-- Export -->
+<button id="exportCSV">Export Tasks (CSV)</button>
+<button id="exportPDF">Export Tasks (PDF)</button>
+
+<script src="app.js"></script>
+</body>
+</html>

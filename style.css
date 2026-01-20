@@ -1,0 +1,131 @@
+:root {
+  --bg: #f2f4f7;
+  --card: #ffffff;
+  --text: #111827;
+  --primary: #2563eb;
+}
+
+.dark {
+  --bg: #111827;
+  --card: #1f2933;
+  --text: #f9fafb;
+  --primary: #3b82f6;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  padding-bottom: 70px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--primary);
+  color: white;
+}
+
+/* Buttons */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Cards */
+.add-task,
+.task,
+.progress-box,
+.pin-setup {
+  background: var(--card);
+  margin: 10px;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+/* Textarea (IMPORTANT UPDATE) */
+textarea#taskTitle {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  padding: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  background: var(--card);
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+textarea#taskTitle:focus {
+  border-color: var(--primary);
+}
+
+/* Tasks */
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+/* Progress */
+.progress-bar {
+  height: 10px;
+  background: #d1d5db;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: var(--primary);
+  transition: width 0.3s;
+}
+
+/* Export Buttons */
+#exportCSV,
+#exportPDF {
+  width: calc(100% - 20px);
+  margin: 10px;
+  background: var(--primary);
+  color: white;
+}
+
+/* Utility */
+.hidden {
+  display: none;
+}
+
+/* Splash */
+#splash {
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#splash img {
+  width: 120px;
+}
